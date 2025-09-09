@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <link rel="stylesheet" href="Project.css">
+</head>
+<body>
+    <div class="container">
+    <form action="" id="form" enctype="multipart/form-data">
+    <h1>Form Input master dan Stok Produk</h1>
+    <label for="kode-produk">Kode Produk</label>
+    <input type="text" nama="kode-produk" kode="kode-Produk" value="MD-000" placeholder="Kode Produk" readonly>
+
+    <label for="nama-Produk">Nama Produk</label>
+    <input type="text" nama="nama-produk" kode="nama-produk" placeholder="Nama produk">
+
+    <label for="harga-produk">Harga Produk</label>
+    <input type="text" nama="harga-produk" kode="harga-produk" placeholder="Harga Produk">
+
+    <label for="satuan">Satuan</label>
+    <select name="satuan" id="satuan">
+    <option value="gelas">Gelas</option>
+    <option value="botol">Botol</option>
+    </select>
+
+    <label for="kategori">Kategori</label>
+    <select name="kategori" id="kategori">
+        <option value="minuma-dingin">Minuman dingin</option>
+        <option value="minuma-dingin">Minuman dingin</option>
+        <option value="minuma-dingin">Minuman dingin</option>
+    </select>
+    <label for="url">Url gambar</label>
+    <input type="url" nama="url" kode="url" placeholder="Masukan url Gambar">
+    <label for="stok-awal">Stok awal</label>
+    <input type="number" nama="stok-awal" kode="stok-awal" placeholder="Stok Awal">
+    <button type="submit">Submit</button>
+    </form>
+    <table>
+        <h1>TABLE STOK BARANG</h1>
+        <tr>
+            <th>No</th>
+            <th>Kode produk</th>
+            <th>Nama produk</th>
+            <th>Kategori</th>
+            <th>Harga produk</th>
+            <th>Stok Produk</th>
+            <th>Gambar Produk</th>
+            <th>Modify</th>
+        </tr>
+    </table>
+    </div>
+    <script src="function.js"></script>
+</body>
+</html>
